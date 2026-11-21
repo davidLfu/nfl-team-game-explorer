@@ -1,0 +1,7 @@
+{
+  "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+  "fetched_at_utc": "2026-11-14T21:07:36.780588+00:00",
+  "season": 2023,
+  "rows": 285,
+  "sha256": "ef1b815a525109289c4876948593f59a70158d61432bc5027fa522cbaf1a21ca"
+}
