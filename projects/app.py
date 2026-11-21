@@ -13,7 +13,7 @@ from explore import explore
 
 st.set_page_config(page_title="David Fu | NFL Team & Game Explorer",layout="wide")
 st.title("NFL Team & Game Explorer")
-st.caption("David Fu Â· Python + SQL Â· historical, reproducible analysis")
+st.caption("David Fu · Python + SQL · historical, reproducible analysis")
 
 
 
@@ -32,7 +32,7 @@ for candidate in candidates:
     quality_path=candidate.parent / "quality_report.json"
     if candidate.exists() and quality_path.exists():
         metadata=json.loads(quality_path.read_text())
-        available[f"{metadata.get('season','unknown')} Â· {metadata.get('scope','REG')}"]=candidate
+        available[f"{metadata.get('season','unknown')} · {metadata.get('scope','REG')}"]=candidate
 if not available:
     st.info("Build the NFL dataset first: python projects/nfl/pipeline.py")
     st.stop()
@@ -41,7 +41,7 @@ database=available[selection]
 summaries=explore(database)
 team=st.sidebar.selectbox("Team",[r["team"] for r in summaries],key="nfl_team")
 summary=next(r for r in summaries if r["team"]==team)
-st.subheader(f"{team} Â· {selection}")
+st.subheader(f"{team} · {selection}")
 a,b,c=st.columns(3)
 a.metric("Record",f"{summary['wins']}-{summary['losses']}-{summary['ties']}")
 b.metric("Points per game",summary["points_per_game"])
