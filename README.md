@@ -1,10 +1,28 @@
+<p align="center">
+  <img src="docs/cover.png" alt="NFL Team & Game Explorer - illustrated project cover" width="880">
+</p>
+
 # NFL Team & Game Explorer
+
+From game results to team-level analysis with Python, SQLite and Streamlit.
+
+[![Project checks](https://github.com/davidLfu/nfl-team-game-explorer/actions/workflows/checks.yml/badge.svg)](https://github.com/davidLfu/nfl-team-game-explorer/actions/workflows/checks.yml)
+
+[Quick start](#run-it) · [Walkthrough](docs/walkthrough.md) · [PDF guide](docs/walkthrough.pdf) · [Code map](projects/nfl/README.md)
+
+---
 
 A schedule file gives each game a home team and an away team. That works for recording a score, but it makes team-level questions awkward: a team's season is split across two sets of columns.
 
 This project turns each completed game into two consistent team perspectives. From there, Python and SQL build team summaries, individual-game breakdowns, rolling scoring margins and rest comparisons. The focus is on getting that transformation right and being able to trace a summary back to the games behind it.
 
-![NFL project cover](docs/cover.png)
+### At a glance
+
+| Source | Included example | Analysis focus |
+| --- | --- | --- |
+| nflverse results | 2023 and 2024 seasons | Team-game transformations and SQL windows |
+
+**Per regular season:** 272 games / 544 team perspectives / 32 teams.
 
 ## Run it
 
@@ -61,3 +79,7 @@ There is no play-by-play, roster or injury model, prediction system, or causal e
 Run `python -m unittest discover -s tests -v`. Nine tests cover pipeline and SQL behavior; one optional app test switches between the two seasons. For the app test, install Streamlit and build both saved seasons first. GitHub Actions does that setup automatically.
 
 Data: [nflverse/nfldata](https://github.com/nflverse/nfldata). This is an independent student portfolio project developed with AI assistance. Cover artwork is illustrative, not a screenshot of the application.
+
+---
+
+**More projects:** [F1 Team & Session Explorer](https://github.com/davidLfu/f1-team-session-explorer) · [VALORANT Round-Event Analytics](https://github.com/davidLfu/valorant-round-event-analytics)

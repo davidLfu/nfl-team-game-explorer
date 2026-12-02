@@ -1,5 +1,7 @@
 # Reading the NFL code
 
+[Project overview](../../README.md) · [Walkthrough](../../docs/walkthrough.md) · [PDF guide](../../docs/walkthrough.pdf)
+
 Use [the main README](../../README.md) for installation and commands, or [the walkthrough](../../docs/walkthrough.md) / [PDF](../../docs/walkthrough.pdf) for a step-by-step explanation.
 
 ## Follow one game
