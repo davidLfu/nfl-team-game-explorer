@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "GameperspectivesclearTeamtoinspectbothopponen",
+  "position": {
+    "x": 20,
+    "y": 410,
+    "width": 1240,
+    "height": 290,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "game_id"
+                }
+              },
+              "queryRef": "TeamGames.game_id",
+              "nativeQueryRef": "game_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "TeamGames.team",
+              "nativeQueryRef": "team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "opponent"
+                }
+              },
+              "queryRef": "TeamGames.opponent",
+              "nativeQueryRef": "opponent"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "points_for"
+                }
+              },
+              "queryRef": "TeamGames.points_for",
+              "nativeQueryRef": "points_for"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "points_against"
+                }
+              },
+              "queryRef": "TeamGames.points_against",
+              "nativeQueryRef": "points_against"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "margin"
+                }
+              },
+              "queryRef": "TeamGames.margin",
+              "nativeQueryRef": "margin"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "computed_rest_days"
+                }
+              },
+              "queryRef": "TeamGames.computed_rest_days",
+              "nativeQueryRef": "computed_rest_days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "rest_advantage_days"
+                }
+              },
+              "queryRef": "TeamGames.rest_advantage_days",
+              "nativeQueryRef": "rest_advantage_days"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Game perspectives - clear Team to inspect both opponents'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

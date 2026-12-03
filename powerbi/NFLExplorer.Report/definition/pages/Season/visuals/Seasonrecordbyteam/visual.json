@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "Seasonrecordbyteam",
+  "position": {
+    "x": 640,
+    "y": 250,
+    "width": 620,
+    "height": 340,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Teams"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "Teams.team",
+              "nativeQueryRef": "team"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "Wins"
+                }
+              },
+              "queryRef": "TeamGames.Wins",
+              "nativeQueryRef": "Wins"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "Losses"
+                }
+              },
+              "queryRef": "TeamGames.Losses",
+              "nativeQueryRef": "Losses"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "Ties"
+                }
+              },
+              "queryRef": "TeamGames.Ties",
+              "nativeQueryRef": "Ties"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "TeamGames"
+                    }
+                  },
+                  "Property": "Point differential"
+                }
+              },
+              "queryRef": "TeamGames.Point differential",
+              "nativeQueryRef": "Point differential"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Season record by team'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,41 @@
+// Reference copy: these measures are already included in the model.
+
+// Distinct games in the filtered team perspectives; not a count of both sides.
+Games =
+DISTINCTCOUNT(TeamGames[game_id])
+
+// Two appearances per game at league level; one per selected team per game.
+Team appearances =
+COUNTROWS(TeamGames)
+
+// Wins for the selected teams.
+Wins =
+CALCULATE(COUNTROWS(TeamGames), KEEPFILTERS(TeamGames[result] = "W"))
+
+// Losses for the selected teams.
+Losses =
+CALCULATE(COUNTROWS(TeamGames), KEEPFILTERS(TeamGames[result] = "L"))
+
+// Tied team appearances.
+Ties =
+CALCULATE(COUNTROWS(TeamGames), KEEPFILTERS(TeamGames[result] = "T"))
+
+// Ties excluded. Blank when there are no decisive games.
+Win rate (decisive) =
+DIVIDE([Wins], [Wins] + [Losses])
+
+// Average points per team-game row, not the total score of both sides.
+Points per appearance =
+AVERAGE(TeamGames[points_for])
+
+// Scored minus conceded; cancels to zero when both sides of every game are included.
+Point differential =
+SUM(TeamGames[margin])
+
+// Precomputed current-plus-two-previous margin. Select one team and season. Descriptive, not predictive.
+Rolling margin =
+IF(HASONEVALUE(Teams[team]) && HASONEVALUE(Games[season]), AVERAGE(TeamGames[trailing_3_game_margin]))
+
+// Scope and interpretation shown in the report.
+Reading note =
+"Regular seasons only. Rolling margin includes the current game. Select one season and team for a game log."

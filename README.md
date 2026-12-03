@@ -4,11 +4,11 @@
 
 # NFL Team & Game Explorer
 
-From game results to team-level analysis with Python, SQLite and Streamlit.
+From game results to team-level analysis with Python, SQLite, Streamlit and Power BI.
 
 [![Project checks](https://github.com/davidLfu/nfl-team-game-explorer/actions/workflows/checks.yml/badge.svg)](https://github.com/davidLfu/nfl-team-game-explorer/actions/workflows/checks.yml)
 
-[Quick start](#run-it) · [Walkthrough](docs/walkthrough.md) · [PDF guide](docs/walkthrough.pdf) · [Code map](projects/nfl/README.md)
+[Quick start](#run-it) · [Power BI](powerbi/README.md) · [Walkthrough](docs/walkthrough.md) · [PDF guide](docs/walkthrough.pdf) · [Code map](projects/nfl/README.md)
 
 ---
 
@@ -23,6 +23,10 @@ This project turns each completed game into two consistent team perspectives. Fr
 | nflverse results | 2023 and 2024 seasons | Team-game transformations and SQL windows |
 
 **Per regular season:** 272 games / 544 team perspectives / 32 teams.
+
+## Power BI report
+
+An editable two-page Power BI project is included alongside the Streamlit app. It has related data tables, slicers and DAX measures, with a Python exporter that reuses this project's SQL pipeline. See the [Power BI setup and model guide](powerbi/README.md) for opening and refreshing it. Desktop rendering and refresh still need verification in Power BI Desktop; the definitions and exported data have been checked separately.
 
 ## Run it
 

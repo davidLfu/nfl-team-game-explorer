@@ -1,0 +1,19 @@
+{
+  "tables": {
+    "Games": 544,
+    "TeamGames": 1088,
+    "Teams": 32
+  },
+  "sources": [
+    {
+      "season": 2023,
+      "source_sha256": "ef1b815a525109289c4876948593f59a70158d61432bc5027fa522cbaf1a21ca",
+      "scope": "REG"
+    },
+    {
+      "season": 2024,
+      "source_sha256": "a91967b62781e0fda08ca148df2ab9d58a9027df04e0ff439a0047826a82d523",
+      "scope": "REG"
+    }
+  ]
+}
